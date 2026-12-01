@@ -1,9 +1,9 @@
 {
   "china-operator-ip": {
     "branch": "ip-lists",
-    "china.txt_sha256": "c6c8512853a6400a535a66c814c91a5819ad6389377f54a7688ffd2557ea2e2e",
-    "china6.txt_sha256": "149c1227b848764228dfeaa1ab7b31e9d582fde39f70a55ce9dff5aa61a5b3ac",
-    "commit": "a1214434b6211eca49508ef42989daaa83fa5436",
+    "china.txt_sha256": "9f366bd1d5380854ed586100d5c7991e8ddeb74ba4b2f6c6afa624115639ed63",
+    "china6.txt_sha256": "4176f312d34a010f90c9e58223f93ddae3dc8819bb84cab20ddee4d4cbe9a136",
+    "commit": "af583ecc626d2e5c3e763247677320314e8717ff",
     "license": "MIT",
     "repository": "https://github.com/gaoyifan/china-operator-ip"
   },
@@ -20,26 +20,26 @@
     "url": "https://download.db-ip.com/free/dbip-country-lite-2026-11.csv.gz"
   },
   "domain-list-community": {
-    "commit": "dff1013c77ee24daaffb2168b5b425894a9f87bc",
+    "commit": "cca061b259b3da310271813086ec11da7b38ef0d",
     "license": "MIT",
     "repository": "https://github.com/v2fly/domain-list-community",
-    "tarball_sha256": "ff389005515f8dd864527ce92d6df8cf16991d8e4deebf6419f85f054270a4c8"
+    "tarball_sha256": "e14c5d352f4be433a09187ff43d6bfe6e702e3eeb1397025ce5dee71a36c4780"
   },
   "gfwlist": {
-    "commit": "f09bc923be065731331b570faf51f5d5402847c4",
-    "gfwlist_txt_sha256": "434830866c66529cdee1f5c025eefd966579daf3bb03a3af435c9a131ffa9789",
+    "commit": "644ecc2e10da60b0f5cd774bf4f41c8a4f1e74b7",
+    "gfwlist_txt_sha256": "fa835e09cd1947ec49f930b65c87341619026af036e032b7585976879fbec33b",
     "license": "LGPL-2.1",
     "repository": "https://github.com/gfwlist/gfwlist"
   },
   "published-ranges": [
     {
       "list": "google",
-      "sha256": "5766a07f2a439b684ede2e2eb3a8797566e82059576491432c532fc60c4bd63a",
+      "sha256": "6b0f19da56dbc534b052c4836a12089f5f502eff3b8ed4be2c9b682ed307952b",
       "url": "https://www.gstatic.com/ipranges/goog.json"
     },
     {
       "list": "google",
-      "sha256": "55529768b161b09322f74d8cfd7d650d3783a328c03e93d178ec92508d6bb370",
+      "sha256": "a9bf631534623eb53209ec80e2fbf01b5cc6d33bbe64cb028fee529842358ac9",
       "url": "https://www.gstatic.com/ipranges/cloud.json"
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "list": "cloudfront",
-      "sha256": "ac60277a1470c3257c41aa3b5445f6afbdcd761596ece1441906bc518402fc8e",
+      "sha256": "9f085478da6c1028024ba3affbd1e02c889303d0cb0b09f9d99c9c9d479d5d5f",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json"
     }
   ]
