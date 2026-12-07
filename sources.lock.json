@@ -1,45 +1,45 @@
 {
   "china-operator-ip": {
     "branch": "ip-lists",
-    "china.txt_sha256": "9f366bd1d5380854ed586100d5c7991e8ddeb74ba4b2f6c6afa624115639ed63",
-    "china6.txt_sha256": "4176f312d34a010f90c9e58223f93ddae3dc8819bb84cab20ddee4d4cbe9a136",
-    "commit": "af583ecc626d2e5c3e763247677320314e8717ff",
+    "china.txt_sha256": "9d777ee5588b54afef077c4ef3de9f7a8d22ea39cfab93f13e78079fb4daf3bb",
+    "china6.txt_sha256": "1f6e369506555dad88c6a948383eea308cee275c096e2facf4b11839bffb261e",
+    "commit": "cf1134831ca98a0fc08eea347faaa2fcb0663674",
     "license": "MIT",
     "repository": "https://github.com/gaoyifan/china-operator-ip"
   },
   "dbip-asn-lite": {
     "license": "CC-BY-4.0",
-    "release": "2026-11",
-    "sha256": "0ea3ba480ed39127fb2ff6bcbea44db14bc978f387efedc28f0411c054c4b1e4",
-    "url": "https://download.db-ip.com/free/dbip-asn-lite-2026-11.csv.gz"
+    "release": "2026-12",
+    "sha256": "a376057e9bccfdce28dc9e64e9912a5a12d0bc56ef1989eddcbcb9056b940be1",
+    "url": "https://download.db-ip.com/free/dbip-asn-lite-2026-12.csv.gz"
   },
   "dbip-country-lite": {
     "license": "CC-BY-4.0",
-    "release": "2026-11",
-    "sha256": "e5c8459d638a272ece7f4d7cfa49dce18d91b4f403f6940ba9249bf0db3781fd",
-    "url": "https://download.db-ip.com/free/dbip-country-lite-2026-11.csv.gz"
+    "release": "2026-12",
+    "sha256": "903c1c7f052b5a42683c5b81190b4017a1f6356de6950fe7ef6218960684792d",
+    "url": "https://download.db-ip.com/free/dbip-country-lite-2026-12.csv.gz"
   },
   "domain-list-community": {
-    "commit": "cca061b259b3da310271813086ec11da7b38ef0d",
+    "commit": "3b638b55da25c985a89e9e00fe124030dea87eab",
     "license": "MIT",
     "repository": "https://github.com/v2fly/domain-list-community",
-    "tarball_sha256": "e14c5d352f4be433a09187ff43d6bfe6e702e3eeb1397025ce5dee71a36c4780"
+    "tarball_sha256": "80d4c275e3cd94d33492e117113ce1d1d17b1adb801e7b6b40ed867e7f8d7b4c"
   },
   "gfwlist": {
-    "commit": "644ecc2e10da60b0f5cd774bf4f41c8a4f1e74b7",
-    "gfwlist_txt_sha256": "fa835e09cd1947ec49f930b65c87341619026af036e032b7585976879fbec33b",
+    "commit": "ed9785b06db17e4d7b3c76224939361422227c1d",
+    "gfwlist_txt_sha256": "4917c5853f24b12c74a970137744d2aaa6aa3bbc4f2ea7ab63d5cba4891042df",
     "license": "LGPL-2.1",
     "repository": "https://github.com/gfwlist/gfwlist"
   },
   "published-ranges": [
     {
       "list": "google",
-      "sha256": "6b0f19da56dbc534b052c4836a12089f5f502eff3b8ed4be2c9b682ed307952b",
+      "sha256": "a2a235f56339628130b35fd9c5530cff81921304e0cfa5e4708adf2729486033",
       "url": "https://www.gstatic.com/ipranges/goog.json"
     },
     {
       "list": "google",
-      "sha256": "a9bf631534623eb53209ec80e2fbf01b5cc6d33bbe64cb028fee529842358ac9",
+      "sha256": "4f47bf5728bb9e8dc6f1cfedeb1fdf6267b8708dc741bf845a47ad1aacf9083b",
       "url": "https://www.gstatic.com/ipranges/cloud.json"
     },
     {
@@ -64,7 +64,7 @@
     },
     {
       "list": "cloudfront",
-      "sha256": "9f085478da6c1028024ba3affbd1e02c889303d0cb0b09f9d99c9c9d479d5d5f",
+      "sha256": "a4bb7d0c5f13e72dc258361de7fddc11829586244f02ea87c5751edc762111c2",
       "url": "https://ip-ranges.amazonaws.com/ip-ranges.json"
     }
   ]
